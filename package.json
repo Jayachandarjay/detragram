@@ -1,0 +1,15 @@
+{
+  "name": "creator-broadcast-platform",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev:public": "npm --prefix apps/public run dev",
+    "dev:admin": "npm --prefix apps/admin run dev",
+    "build:public": "npm --prefix apps/public run build",
+    "build:admin": "npm --prefix apps/admin run build"
+  },
+  "workspaces": [
+    "apps/admin",
+    "apps/public"
+  ]
+}
